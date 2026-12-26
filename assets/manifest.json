@@ -1,0 +1,110 @@
+{
+  "models": {
+    "sofa_03": "./assets/models/sofa_03/sofa_03.gltf",
+    "sofa_02": "./assets/models/sofa_02/sofa_02.gltf",
+    "modern_arm_chair_01": "./assets/models/modern_arm_chair_01/modern_arm_chair_01.gltf",
+    "mid_century_lounge_chair": "./assets/models/mid_century_lounge_chair/mid_century_lounge_chair.gltf",
+    "modern_coffee_table_01": "./assets/models/modern_coffee_table_01/modern_coffee_table_01.gltf",
+    "wooden_table_02": "./assets/models/wooden_table_02/wooden_table_02.gltf",
+    "dining_chair_02": "./assets/models/dining_chair_02/dining_chair_02.gltf",
+    "modern_wooden_cabinet": "./assets/models/modern_wooden_cabinet/modern_wooden_cabinet.gltf",
+    "drawer_cabinet": "./assets/models/drawer_cabinet/drawer_cabinet.gltf",
+    "ClassicNightstand_01": "./assets/models/ClassicNightstand_01/ClassicNightstand_01.gltf",
+    "potted_plant_02": "./assets/models/potted_plant_02/potted_plant_02.gltf",
+    "potted_plant_04": "./assets/models/potted_plant_04/potted_plant_04.gltf",
+    "outdoor_table_chair_set_01": "./assets/models/outdoor_table_chair_set_01/outdoor_table_chair_set_01.gltf",
+    "desk_lamp_arm_01": "./assets/models/desk_lamp_arm_01/desk_lamp_arm_01.gltf",
+    "ceramic_vase_01": "./assets/models/ceramic_vase_01/ceramic_vase_01.gltf",
+    "GothicBed_01": "./assets/models/GothicBed_01/GothicBed_01.gltf",
+    "side_table_01": "./assets/models/side_table_01/side_table_01.gltf",
+    "fern_02": "./assets/models/fern_02/fern_02.gltf",
+    "anthurium_botany_01": "./assets/models/anthurium_botany_01/anthurium_botany_01.gltf",
+    "calathea_orbifolia_01": "./assets/models/calathea_orbifolia_01/calathea_orbifolia_01.gltf",
+    "pachira_aquatica_01": "./assets/models/pachira_aquatica_01/pachira_aquatica_01.gltf",
+    "potted_plant_01": "./assets/models/potted_plant_01/potted_plant_01.gltf",
+    "shrub_04": "./assets/models/shrub_04/shrub_04.gltf",
+    "shrub_02": "./assets/models/shrub_02/shrub_02.gltf",
+    "shrub_sorrel_01": "./assets/models/shrub_sorrel_01/shrub_sorrel_01.gltf",
+    "periwinkle_plant": "./assets/models/periwinkle_plant/periwinkle_plant.gltf",
+    "flower_gazania": "./assets/models/flower_gazania/flower_gazania.gltf",
+    "othonna_cerarioides": "./assets/models/othonna_cerarioides/othonna_cerarioides.gltf"
+  },
+  "textures": {
+    "laminate_floor_02": {
+      "map": "./assets/textures/laminate_floor_02/map.jpg",
+      "normalMap": "./assets/textures/laminate_floor_02/normalMap.jpg",
+      "roughnessMap": "./assets/textures/laminate_floor_02/roughnessMap.jpg"
+    },
+    "wood_floor": {
+      "map": "./assets/textures/wood_floor/map.jpg",
+      "normalMap": "./assets/textures/wood_floor/normalMap.jpg",
+      "roughnessMap": "./assets/textures/wood_floor/roughnessMap.jpg"
+    },
+    "floor_tiles_06": {
+      "map": "./assets/textures/floor_tiles_06/map.jpg",
+      "normalMap": "./assets/textures/floor_tiles_06/normalMap.jpg",
+      "roughnessMap": "./assets/textures/floor_tiles_06/roughnessMap.jpg"
+    },
+    "stone_tiles_02": {
+      "map": "./assets/textures/stone_tiles_02/map.jpg",
+      "normalMap": "./assets/textures/stone_tiles_02/normalMap.jpg",
+      "roughnessMap": "./assets/textures/stone_tiles_02/roughnessMap.jpg"
+    },
+    "terrazzo_tiles": {
+      "map": "./assets/textures/terrazzo_tiles/map.jpg",
+      "normalMap": "./assets/textures/terrazzo_tiles/normalMap.jpg",
+      "roughnessMap": "./assets/textures/terrazzo_tiles/roughnessMap.jpg"
+    },
+    "square_concrete_pavers": {
+      "map": "./assets/textures/square_concrete_pavers/map.jpg",
+      "normalMap": "./assets/textures/square_concrete_pavers/normalMap.jpg",
+      "roughnessMap": "./assets/textures/square_concrete_pavers/roughnessMap.jpg"
+    },
+    "concrete_pavement": {
+      "map": "./assets/textures/concrete_pavement/map.jpg",
+      "normalMap": "./assets/textures/concrete_pavement/normalMap.jpg",
+      "roughnessMap": "./assets/textures/concrete_pavement/roughnessMap.jpg"
+    },
+    "white_plaster_02": {
+      "map": "./assets/textures/white_plaster_02/map.jpg",
+      "normalMap": "./assets/textures/white_plaster_02/normalMap.jpg",
+      "roughnessMap": "./assets/textures/white_plaster_02/roughnessMap.jpg"
+    },
+    "beige_wall_001": {
+      "map": "./assets/textures/beige_wall_001/map.jpg",
+      "normalMap": "./assets/textures/beige_wall_001/normalMap.jpg",
+      "roughnessMap": "./assets/textures/beige_wall_001/roughnessMap.jpg"
+    },
+    "marble_01": {
+      "map": "./assets/textures/marble_01/map.jpg",
+      "normalMap": "./assets/textures/marble_01/normalMap.jpg",
+      "roughnessMap": "./assets/textures/marble_01/roughnessMap.jpg"
+    },
+    "teak_veneer": {
+      "map": "./assets/textures/teak_veneer/map.jpg",
+      "normalMap": "./assets/textures/teak_veneer/normalMap.jpg",
+      "roughnessMap": "./assets/textures/teak_veneer/roughnessMap.jpg"
+    },
+    "american_walnut_veneer": {
+      "map": "./assets/textures/american_walnut_veneer/map.jpg",
+      "normalMap": "./assets/textures/american_walnut_veneer/normalMap.jpg",
+      "roughnessMap": "./assets/textures/american_walnut_veneer/roughnessMap.jpg"
+    },
+    "rough_linen": {
+      "map": "./assets/textures/rough_linen/map.jpg",
+      "normalMap": "./assets/textures/rough_linen/normalMap.jpg",
+      "roughnessMap": "./assets/textures/rough_linen/roughnessMap.jpg"
+    },
+    "clean_asphalt": {
+      "map": "./assets/textures/clean_asphalt/map.jpg",
+      "normalMap": "./assets/textures/clean_asphalt/normalMap.jpg",
+      "roughnessMap": "./assets/textures/clean_asphalt/roughnessMap.jpg"
+    },
+    "sparse_grass": {
+      "map": "./assets/textures/sparse_grass/map.jpg",
+      "normalMap": "./assets/textures/sparse_grass/normalMap.jpg",
+      "roughnessMap": "./assets/textures/sparse_grass/roughnessMap.jpg"
+    }
+  },
+  "hdri": "./assets/hdri/kloofendal_48d_partly_cloudy_puresky_1k.hdr"
+}

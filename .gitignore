@@ -1,0 +1,6 @@
+# Keep source architectural PDFs private on local disk
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
