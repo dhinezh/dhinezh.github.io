@@ -207,9 +207,9 @@ async function init() {
   controls.screenSpacePanning = true;
   controls.touches = {
     ONE: THREE.TOUCH.ROTATE,
-    TWO: THREE.TOUCH.DOLLY_PAN,
+    TWO: THREE.TOUCH.DOLLY_ROTATE,
   };
-  controls.rotateSpeed = isMobile ? 0.72 : 1.0;
+  controls.rotateSpeed = isMobile ? 0.78 : 1.0;
   controls.zoomSpeed = isMobile ? 0.9 : 1.0;
   controls.panSpeed = isMobile ? 0.85 : 1.0;
   controls.maxPolarAngle = Math.PI * 0.485;
@@ -901,12 +901,53 @@ async function init() {
   renderer.domElement.addEventListener('touchend', endLookTouch, { passive: true });
   renderer.domElement.addEventListener('touchcancel', endLookTouch, { passive: true });
 
+  // Two-finger twist rotation around target (complements OrbitControls TWO: DOLLY_ROTATE)
+  // Uses pure public vector math so it works on both Ortho & Persp cameras without private APIs.
+  let prevTwistAngle = null;
+  const twistOffset = new THREE.Vector3();
+  const twistYAxis = new THREE.Vector3(0, 1, 0);
+  renderer.domElement.addEventListener('touchstart', (e) => {
+    if (walkMode) { prevTwistAngle = null; return; }
+    if (e.touches.length === 2) {
+      const dx = e.touches[1].clientX - e.touches[0].clientX;
+      const dy = e.touches[1].clientY - e.touches[0].clientY;
+      prevTwistAngle = Math.atan2(dy, dx);
+      anim = null;
+    } else {
+      prevTwistAngle = null;
+    }
+  }, { passive: true });
+  renderer.domElement.addEventListener('touchmove', (e) => {
+    if (walkMode || e.touches.length !== 2 || prevTwistAngle === null) return;
+    const dx = e.touches[1].clientX - e.touches[0].clientX;
+    const dy = e.touches[1].clientY - e.touches[0].clientY;
+    if (Math.hypot(dx, dy) < 20) return;
+    const angle = Math.atan2(dy, dx);
+    let delta = angle - prevTwistAngle;
+    if (delta > Math.PI) delta -= Math.PI * 2;
+    if (delta < -Math.PI) delta += Math.PI * 2;
+    prevTwistAngle = angle;
+    // Ignore tiny angle noise while pinching straight in/out
+    if (Math.abs(delta) < 0.0025) return;
+    delta = Math.max(-0.25, Math.min(0.25, delta));
+    twistOffset.copy(activeCam.position).sub(controls.target);
+    twistOffset.applyAxisAngle(twistYAxis, delta);
+    activeCam.position.copy(controls.target).add(twistOffset);
+    activeCam.lookAt(controls.target);
+  }, { passive: true });
+  function endTwistTouch(e) {
+    if (!e.touches || e.touches.length !== 2) prevTwistAngle = null;
+  }
+  renderer.domElement.addEventListener('touchend', endTwistTouch, { passive: true });
+  renderer.domElement.addEventListener('touchcancel', endTwistTouch, { passive: true });
+
   // Prevent stuck keys or pointers when switching apps/tabs on mobile or desktop
   window.addEventListener('blur', () => {
     activePointers.clear();
     tapCandidate = null;
     walkDragging = false;
     lookTouchId = null;
+    prevTwistAngle = null;
     clearDpadState();
     keys.clear();
   });
