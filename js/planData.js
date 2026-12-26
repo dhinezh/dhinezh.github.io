@@ -180,9 +180,9 @@ export const GROUND_FLOOR_PLAN = {
         { type: 'window', start: 20.083, end: 26.083, sill: ARCH.WIN_SILL, height: ARCH.WIN_H, extSide: -1 },
       ],
     },
-    // Rear (North) wall of main house: x=0..29.25, d=33..33.75
+    // Rear (North) wall (full width including washing machine alcove & portico W.C.Bath): x=0..39.25, d=33..33.75
     {
-      orientation: 'h', start: 0, end: 29.25, t1: 33.0, t2: 33.75, ext: true,
+      orientation: 'h', start: 0, end: 39.25, t1: 33.0, t2: 33.75, ext: true,
       openings: [
         // W6: M.Bed rear window (4'-0")
         { type: 'window', start: 11.75, end: 15.75, sill: ARCH.WIN_SILL, height: ARCH.WIN_H, extSide: 1 },
@@ -190,6 +190,8 @@ export const GROUND_FLOOR_PLAN = {
         { type: 'vent', start: 17.875, end: 20.375, sill: ARCH.VENT_SILL, height: ARCH.VENT_H, extSide: 1 },
         // W7: Stairwell rear window (3'-0")
         { type: 'window', start: 23.833, end: 26.833, sill: ARCH.WIN_SILL, height: ARCH.WIN_H, extSide: 1 },
+        // V2: Portico W.C.Bath ventilator (2'-6")
+        { type: 'vent', start: 36.0, end: 38.5, sill: ARCH.VENT_SILL, height: ARCH.VENT_H, extSide: 1 },
       ],
     },
     // West exterior wall (between front & rear corners): d=0.75..33.0, x=0..0.75
@@ -228,14 +230,6 @@ export const GROUND_FLOOR_PLAN = {
       openings: [
         // D: Door into portico W.C.Bath (2'-6")
         { type: 'door', start: 36.0, end: 38.5, sill: 0, height: ARCH.DOOR_H, hinge: 'end', swingDir: 1, openDeg: 35 },
-      ],
-    },
-    // North wall (9"): x=31.5..39.25, d=33.0..33.75
-    {
-      orientation: 'h', start: 31.5, end: 39.25, t1: 33.0, t2: 33.75, ext: true,
-      openings: [
-        // V2: Portico W.C.Bath ventilator (2'-6")
-        { type: 'vent', start: 36.0, end: 38.5, sill: ARCH.VENT_SILL, height: ARCH.VENT_H, extSide: 1 },
       ],
     },
     // West wall (4.5"): x=31.5..31.875, d=28.5..33.0
@@ -280,8 +274,6 @@ export const GROUND_FLOOR_PLAN = {
     { x1: 38.5, x2: 39.25, d1: 0, d2: 0.75 },
     { x1: 38.5, x2: 39.25, d1: 13.75, d2: 14.5 },
     { x1: 38.5, x2: 39.25, d1: 27.0, d2: 27.75 },
-    // Small compound/beam tie at north side between main house rear and W.C.Bath
-    { x1: 29.25, x2: 31.5, d1: 33.0, d2: 33.75, beamOnly: true },
   ],
 };
 
